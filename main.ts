@@ -399,7 +399,6 @@ drawTextCentered(512, 1010, "DRAWN BY CODE \u00B7 NO PHOTOS \u00B7 ALL FACTS DAT
 // ---------------------------------------------------------------- output
 const png = encodePNG();
 fs.mkdirSync("/output", { recursive: true });
-fs.writeFileSync("entry.png", png);
 fs.writeFileSync("/output/entry.png", png);
 const sha = crypto.createHash("sha256").update(png).digest("hex");
 console.log("wrote entry.png + /output/entry.png");
